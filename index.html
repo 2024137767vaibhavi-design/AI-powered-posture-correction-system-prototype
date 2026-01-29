@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>InjuryShield AI</title>
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/pose"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils"></script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+InjuryShield <span>AI Injury Prevention</span>
+</header>
+
+<main>
+
+<div class="camera-card">
+  <video id="video" autoplay playsinline></video>
+  <canvas id="canvas"></canvas>
+</div>
+
+<div class="dashboard">
+
+<div class="box">
+<p>Exercise</p>
+<h2 id="exercise">--</h2>
+</div>
+
+<div class="box">
+<p>Elbow Angle</p>
+<h2 id="elbow">--</h2>
+</div>
+
+<div class="box">
+<p>Knee Angle</p>
+<h2 id="knee">--</h2>
+</div>
+
+<div class="warning-box">
+<h2 id="warning">Good Form</h2>
+</div>
+
+</div>
+
+</main>
+
+<footer>
+AI Powered Computer Vision Fitness Safety System
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
